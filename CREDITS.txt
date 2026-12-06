@@ -1,0 +1,7 @@
+CREDITS.TXT
+
+Player character model and animations
+Asset pack: Ultimate Animated Character Pack
+Creator: Quaternius
+License: CC0 (Public Domain)
+Source: https://quaternius.com/packs/ultimatedanimatedcharacter
