@@ -1,20 +1,23 @@
+using System.Collections;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 public class RunnerCamera : MonoBehaviour
 {
-    [SerializeField] private Transform player;
+    [FormerlySerializedAs("player")] [SerializeField] private Transform playerTransform;
 
     private float zOffset;
 
     private void Start()
     {
-        zOffset = transform.position.z - player.position.z;
+        playerTransform = GameObject.FindGameObjectWithTag("Player").transform;
+        zOffset = transform.position.z - playerTransform.position.z;
     }
 
     private void LateUpdate()
     {
         Vector3 position = transform.position;
-        position.z = player.position.z + zOffset;
+        position.z = playerTransform.position.z + zOffset;
         transform.position = position;
     }
 }

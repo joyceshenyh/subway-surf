@@ -9,9 +9,10 @@ public class CoinCollector : MonoBehaviour
     private AudioSource audioSource;
     private int coins;
 
-    private void Awake()
+    private void Start()
     {
         audioSource = GetComponent<AudioSource>();
+        coinText = FindAnyObjectByType<TMP_Text>();
         UpdateDisplay();
     }
 

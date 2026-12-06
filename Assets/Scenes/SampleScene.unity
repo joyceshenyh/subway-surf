@@ -269,7 +269,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f702340be0cd91d42854389dd1ef1351, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RunnerCamera
-  player: {fileID: 2127281212}
+  playerTransform: {fileID: 0}
 --- !u!1 &381214770
 GameObject:
   m_ObjectHideFlags: 0
@@ -1438,7 +1438,7 @@ GameObject:
   - component: {fileID: 2127281214}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1570,8 +1570,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 439f9c193416a0d459d1f68e1171d7c1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CoinCollector
-  coinText: {fileID: 1357130621}
-  pickupSound: {fileID: 8300000, guid: 86130391b20ea2246adeb91b5bc6d867, type: 3}
+  coinText: {fileID: 0}
+  pickupSound: {fileID: 0}
 --- !u!82 &2127281215
 AudioSource:
   m_ObjectHideFlags: 0

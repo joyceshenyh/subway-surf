@@ -17,7 +17,7 @@ public class RunnerController : MonoBehaviour
     private int currentLane = 0;
     private float verticalSpeed;
 
-    private void Awake()
+    private void Start()
     {
         controller = GetComponent<CharacterController>();
     }
