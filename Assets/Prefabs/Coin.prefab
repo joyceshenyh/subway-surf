@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 986819013759991556}
   - component: {fileID: 2212902280894000060}
   - component: {fileID: 7309537147519781179}
+  - component: {fileID: -91112652439364623}
   m_Layer: 0
   m_Name: Coin
   m_TagString: Coin
@@ -82,6 +83,18 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &-91112652439364623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4449804384909225184}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae622709d3016e24b9e581bdc8e889a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1001 &8523834115614114111
 PrefabInstance:
   m_ObjectHideFlags: 0
