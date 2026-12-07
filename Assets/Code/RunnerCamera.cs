@@ -5,6 +5,8 @@ using UnityEngine.Serialization;
 public class RunnerCamera : MonoBehaviour
 {
     [FormerlySerializedAs("player")] [SerializeField] private Transform playerTransform;
+    private AudioSource audioSource;
+    private AudioClip audioClip;
 
     private float zOffset;
 
@@ -12,6 +14,11 @@ public class RunnerCamera : MonoBehaviour
     {
         playerTransform = GameObject.FindGameObjectWithTag("Player").transform;
         zOffset = transform.position.z - playerTransform.position.z;
+        
+        audioClip = Resources.Load<AudioClip>("Cipher2");
+        audioSource = GetComponent<AudioSource>();
+        
+        audioSource.PlayOneShot(audioClip);
     }
 
     private void LateUpdate()
