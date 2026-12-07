@@ -12,3 +12,7 @@ License: Creative Commons Attribution 4.0 International
 https://creativecommons.org/licenses/by/4.0/
 
 Coin sound by Brackeys, Asbjørn Thirslund - (https://brackeysgames.itch.io/brackeys-platformer-bundle)
+
+BlenderKit — Materials and textures used in creating the subway train, wooden crate, and coin models.
+https://www.blenderkit.com/
+License: CC0 or Royalty Free, depending on the individual material.
