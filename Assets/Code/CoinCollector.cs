@@ -12,7 +12,6 @@ public class CoinCollector : MonoBehaviour
     private void Start()
     {
         audioSource = GetComponent<AudioSource>();
-        coinText = FindAnyObjectByType<TMP_Text>();
         UpdateDisplay();
     }
 
