@@ -5,3 +5,10 @@ Asset pack: Ultimate Animated Character Pack
 Creator: Quaternius
 License: CC0 (Public Domain)
 Source: https://quaternius.com/packs/ultimatedanimatedcharacter
+
+Background music: “Cipher” by Kevin MacLeod (incompetech.com)
+Source: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100844
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Coin sound by Brackeys, Asbjørn Thirslund - (https://brackeysgames.itch.io/brackeys-platformer-bundle)
